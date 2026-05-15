@@ -43,6 +43,7 @@ import {
 } from 'lucide-react';
 import { toast } from 'sonner';
 import SEO from '../components/SEO';
+import { DirectoryIcon, FeedIcon, BlogIcon, LabsIcon, ProfilesIcon, EventsIcon, AcademyIcon } from '../components/CustomIcons';
 import { globalSearchData } from '../../data/searchData';
 import { useProfiles, generateSlug } from '../../hooks/useProfiles';
 import dynamic from 'next/dynamic';
@@ -997,10 +998,10 @@ export default function Home() {
             className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4"
           >
             {[
-              { name: 'Directory', icon: <Users className="w-5 h-5" />, path: '/directory', color: 'text-blue-600 dark:text-blue-400', bg: 'bg-blue-50 dark:bg-blue-950/30' },
-              { name: 'Feed', icon: <Rss className="w-5 h-5" />, path: '/feed', color: 'text-emerald-600 dark:text-emerald-400', bg: 'bg-emerald-50 dark:bg-emerald-950/30' },
-              { name: 'Blog', icon: <PenLine className="w-5 h-5" />, path: '/blog', color: 'text-purple-600 dark:text-purple-400', bg: 'bg-purple-50 dark:bg-purple-950/30' },
-              { name: 'Labs', icon: <Beaker className="w-5 h-5" />, path: '/labs', color: 'text-amber-600 dark:text-amber-400', bg: 'bg-amber-50 dark:bg-amber-950/30' },
+              { name: 'Directory', icon: <DirectoryIcon className="w-5 h-5" />, path: '/directory', color: 'text-blue-600 dark:text-blue-400', bg: 'bg-blue-50 dark:bg-blue-950/30' },
+              { name: 'Feed', icon: <FeedIcon className="w-5 h-5" />, path: '/feed', color: 'text-emerald-600 dark:text-emerald-400', bg: 'bg-emerald-50 dark:bg-emerald-950/30' },
+              { name: 'Blog', icon: <BlogIcon className="w-5 h-5" />, path: '/blog', color: 'text-purple-600 dark:text-purple-400', bg: 'bg-purple-50 dark:bg-purple-950/30' },
+              { name: 'Labs', icon: <LabsIcon className="w-5 h-5" />, path: '/labs', color: 'text-amber-600 dark:text-amber-400', bg: 'bg-amber-50 dark:bg-amber-950/30' },
             ].map((link) => (
               <Link
                 key={link.name}
@@ -1027,11 +1028,11 @@ export default function Home() {
         <div className="max-w-4xl mx-auto">
           <div className="flex justify-center gap-3 sm:gap-4 flex-wrap">
             {[
-              { icon: <Users className="w-5 h-5" />, label: 'Profiles', path: '/directory', color: 'text-blue-600 dark:text-blue-400', glow: 'hover:shadow-blue-500/25' },
-              { icon: <Rss className="w-5 h-5" />, label: 'Blog', path: '/blog', color: 'text-purple-600 dark:text-purple-400', glow: 'hover:shadow-purple-500/25' },
-              { icon: <Calendar className="w-5 h-5" />, label: 'Events', path: '/events', color: 'text-amber-600 dark:text-amber-400', glow: 'hover:shadow-amber-500/25' },
-              { icon: <FlaskConical className="w-5 h-5" />, label: 'Labs', path: '/labs', color: 'text-emerald-600 dark:text-emerald-400', glow: 'hover:shadow-emerald-500/25' },
-              { icon: <GraduationCap className="w-5 h-5" />, label: 'Academy', path: '/academy', color: 'text-rose-600 dark:text-rose-400', glow: 'hover:shadow-rose-500/25' },
+              { icon: <ProfilesIcon className="w-5 h-5" />, label: 'Profiles', path: '/directory', color: 'text-blue-600 dark:text-blue-400', glow: 'hover:shadow-blue-500/25' },
+              { icon: <BlogIcon className="w-5 h-5" />, label: 'Blog', path: '/blog', color: 'text-purple-600 dark:text-purple-400', glow: 'hover:shadow-purple-500/25' },
+              { icon: <EventsIcon className="w-5 h-5" />, label: 'Events', path: '/events', color: 'text-amber-600 dark:text-amber-400', glow: 'hover:shadow-amber-500/25' },
+              { icon: <LabsIcon className="w-5 h-5" />, label: 'Labs', path: '/labs', color: 'text-emerald-600 dark:text-emerald-400', glow: 'hover:shadow-emerald-500/25' },
+              { icon: <AcademyIcon className="w-5 h-5" />, label: 'Academy', path: '/academy', color: 'text-rose-600 dark:text-rose-400', glow: 'hover:shadow-rose-500/25' },
             ].map((item, i) => (
               <motion.div
                 key={item.label}

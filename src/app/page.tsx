@@ -6,6 +6,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import Navbar from '@/focuslinks/components/Navbar';
 import Footer from '@/focuslinks/components/Footer';
 import GettingStartedModal from '@/focuslinks/components/GettingStartedModal';
+import OnboardingWizard from '@/focuslinks/components/OnboardingWizard';
 import CommandPalette from '@/focuslinks/components/CommandPalette';
 import OnboardingTour from '@/focuslinks/components/OnboardingTour';
 import Breadcrumbs from '@/focuslinks/components/Breadcrumbs';
@@ -187,6 +188,7 @@ export default function Page() {
       <div className="min-h-screen bg-gray-50 dark:bg-slate-950 font-sans text-gray-900 dark:text-gray-100 flex flex-col transition-colors duration-200">
         <Navbar />
         <GettingStartedModal />
+        <OnboardingWizard />
         <CommandPalette />
         <OnboardingTour />
         <BottomNav />
